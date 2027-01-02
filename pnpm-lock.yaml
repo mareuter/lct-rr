@@ -266,7 +266,7 @@ catalogs:
       version: 9.1.7
     isbot:
       specifier: ^5.1.36
-      version: 5.2.6
+      version: 5.2.11
     lint-staged:
       specifier: ^17.0.8
       version: 17.7.1
@@ -352,7 +352,7 @@ importers:
         version: link:../../packages/ui
       isbot:
         specifier: 'catalog:'
-        version: 5.2.6
+        version: 5.2.11
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -2716,8 +2716,8 @@ packages:
   isarray@2.0.5:
     resolution: {integrity: sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw==}
 
-  isbot@5.2.6:
-    resolution: {integrity: sha512-o2QvNgpEkbUBUiFaQ0rJyFV4ZArNNFalAFqbK0fKMLAs4icBnDYZQGpwF1jg4IkwlTE6DVcFSJBg9SnXS4fNWw==}
+  isbot@5.2.11:
+    resolution: {integrity: sha512-22Lg6uLwfQPNqjulvjskVLChvo+TFSJfLnogwydkWvsZuC+02IPYn35QRWakC5vLe12lssc0Ua3lCtjwzxuN5w==}
     engines: {node: '>=18'}
 
   isexe@2.0.0:
@@ -4229,7 +4229,7 @@ snapshots:
       dedent: 1.7.2
       es-module-lexer: 2.3.2
       exit-hook: 5.1.0
-      isbot: 5.2.6
+      isbot: 5.2.11
       jsesc: 3.1.0
       lodash: 4.18.1
       p-map: 7.1.2
@@ -5770,7 +5770,7 @@ snapshots:
 
   isarray@2.0.5: {}
 
-  isbot@5.2.6: {}
+  isbot@5.2.11: {}
 
   isexe@2.0.0: {}
 
